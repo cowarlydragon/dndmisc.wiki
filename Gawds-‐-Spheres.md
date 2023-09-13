@@ -1,8 +1,11 @@
 The Positive Spheres are slightly different from the BECMI Spheres:
 
 Matter : Matter is essentially the same, it provides substance and permanence
+
 Energy: Energy is essentially the same, it provides power, energy, and disruption
+
 Change: replaces/includes Time, it provides the framework of transmutation, reaction, flow, evolution, and time
+
 Design: replaces Thought, it concerns itself with form, art, ideas, sophistication, and the metaphysical
 
 Matter and Change are strongly opposed to each other, it is the "blood feud" of the positive spheres
@@ -12,10 +15,13 @@ Entropy has been expanded to four opposing negative spheres:
 
 Negative Sphere of Destruction: negates matter
   Primary hierarch: Thanatos
+
 Negative Sphere of Dissipation (negates energy): decreases energy to silence, darkness, and nothingness
   Primary hierarch: Nyx
+
 Negative Sphere of Corruption (negates change): twists transmutations to malevolent, undesired, and twisted outcomes
   Primary hierarch: Asmodeus
+
 Negative Sphere of Decay (negates design): rots and returns forms and designs to their base components, essentially pure Entropy
   Primary hierarch: Hel
 
