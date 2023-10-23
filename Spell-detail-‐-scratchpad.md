@@ -1,0 +1,90 @@
+Ability Scores: 
+  base:  STR / CON / DEX / INT / WIS / CHA :: for each stat:
+    - roll to determine the max base potential (top.3of5d6, then loop (1d6==6 ? +1 to max base + roll again else stop), max 25)
+      - note the number of "special points", these are added to secondary abilities with partials
+    - then roll 3d6 for current stat (swap potential and current if current > potential)
+
+  secondary ability scores:
+    - if any of the base scores are >18, set them to 18. Then after computing the score, add any "special points" to enhance it 
+    size (human): 1d8 + (1/3 STR + 2/3 CON)/18*10 
+    running speed (human): 1d8 + (1/3 STR + 2/3 DEX)/18*10
+    reaction speed: 1d8 + (1/3 WIS + 2/3 DEX)/18*10
+    leadership: 1d8 + (1/3 WIS + 2/3 CHA)/18*10
+    grit/mental endurance: 1d8 + (2/3 WIS + 1/3 CON)/18*10
+    physical endurance: 1d8 + (CON)/18*10
+
+  save skills (generic, class may modify):
+    Fortitude: 2/3 P.E. + 1/3 CON + 3d6
+    Will: 2/3 M.E. + 1/3 WIS + 3d6
+    Reflex: 1/3 react + 1/3 DEX + 1/3 WIS + 3d6
+
+Grades of Skill:
+  - for each skill, roll 3d6 for natural affinity to the skill
+  - note that a high natural affinity for a skill can overcome low ability scores. 
+  - the skill + the core ability contribution represents the maximum potential "level" of the skill
+  - character classes can enhance the natural affinity roll if it is low, classes help with the floor
+  - derivative/activated/evolutionary skills may roll differently that 3d6, such as 6+2d6, to indicate skill similarities
+
+Check roll (aka 1d20 in d20): 
+Unskilled: 1d8 +(1d8==8 ? +1d6)
+ - can attempt skill if skill has no dependent skills, or you have dependent skills
+ - must meet minimum attribute qualifications
+ - must roll at least 7 on the skill potential
+Novice - 1d10 +(1d6==6 ? +1d8)
+Basic - 1d15
+Skilled - 1d20
+Expert - (top 2of3d10)
+Distinguished - 2+(top2.3d9)
+Elite - 4+(top2.3d8)
+Master - 8+(top2.4d6)
+Grand Master - 10+(top 1of3d10)
+Epic - as GM +1d4 +(1d6==6 ? +1d4)x3
+Legendary - as GM +1d6 +(1d5==5 ? +1d6)x4
+Mythical - as GM +1d10 +(1d4==4 ? +1d8)x5
+Divine - as GM +1d20 +(1d3==3 ? +1d10)x6
+
+Skills in general:    
+  General potential: core ability scores form the basis of the skill to 18 (like half str + half dex)
+  Specific potential: roll 3d6 (if school/class related then roll may be better like 6+2d6)
+  Total potential is the sum of general and specific potential, plus INT and WIS modifiers, if <0, skill cannot be learned
+
+
+
+
+
+
+
+
+Cure Light Wounds (touch, 1 round, 1d6+1hp or paralysis)
+
+
+Detect Evil (self, 6 turns, detection range 120')
+
+Detect Magic (self, 2 turns, detection range 60')
+
+Light (target range 120', 12 turns, 15' light sphere or blindness or cancel darkness)
+
+Protection from Evil (caster only, 12 turns, evil cannot touch + combat/save bonuses vs evil)
+
+Purify Food and Water (target range 10', permanent effect, 6 quarts / 1 preserved ration / 12 food servings)
+
+Remove Fear (touch, 2 turns, allow save vs spells reattempt for target +1/cleric level)
+
+Resist Cold (self, 6 turns, all within 30' +2 save vs cold, -1 dmg/die)
+
+Bless (self, 6 turns, all within 20' +1 to att/dmg/morale or purification)
+
+Hold Person (target 180', 9 turns, paralysis save vs spells -2 individual, or 1d4 individuals, 4 HD or less)
+
+Know Alignment (target 10', 1 target)
+
+Resist Fire (target 30', 2 turns, resist fire +2 save -1/die dmg)
+
+Silence 15' Radius (target in 180', 12 turns, moves with target (save vs spells) or location no spellcasting or talking)
+
+Snake Charm
+
+Speak with Animals
+
+Continual Light
+
