@@ -52,6 +52,28 @@ Skills in general:
   Specific potential: roll 3d6 (if school/class related then roll may be better like 6+2d6)
   Total potential is the sum of general and specific potential, plus INT and WIS modifiers, if <0, skill cannot be learned
 
+-------------------- 
+Combat? 
+
+- question: round length: D&D: 10 seconds, AD&D: 1 minute
+
+- melee attack ability 
+  - general melee combat skill
+  - weapon mastery
+  - weapon attribute usable (STR vs DEX balance)
+  - weapon reach ability
+
+- melee damage ability (strength generally, but sometimes accuracy is more important)
+
+- melee defense ability (stances, parrying, dodging, anticipation)
+
+- combat fatigue (physical endurance, attack efficiency, running/closing distance/tactical retreat, defense)
+
+- armor will tank damage (coverage, strength of armor damage reduction, degradation of armor
+
+- blunt, slice, stab/pierce
+
+- trip, disarm
 
 
 
@@ -60,17 +82,24 @@ Skills in general:
 
 
 Cure Light Wounds (touch, 1 round, 1d6+1hp or paralysis)
-
+  to Cure Disease (3rd)
+    to Cure Serious Wounds (4th) / Neutralize Poison (4th)
+      to Cure Critical Wounds (?6th?)
+        to Cureall (7th)
 
 Detect Evil (self, 6 turns, detection range 120')
 
 Detect Magic (self, 2 turns, detection range 60')
 
 Light (target range 120', 12 turns, 15' light sphere or blindness or cancel darkness)
+  Continual Light
 
 Protection from Evil (caster only, 12 turns, evil cannot touch + combat/save bonuses vs evil)
 
 Purify Food and Water (target range 10', permanent effect, 6 quarts / 1 preserved ration / 12 food servings)
+  Create Water (4th)
+    Create Food (5th)
+    
 
 Remove Fear (touch, 2 turns, allow save vs spells reattempt for target +1/cleric level)
 
@@ -91,4 +120,6 @@ Snake Charm
 Speak with Animals
 
 Continual Light
+
+
 
