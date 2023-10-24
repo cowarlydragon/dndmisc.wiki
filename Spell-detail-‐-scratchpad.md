@@ -1,10 +1,14 @@
 Ability Scores: 
   base:  STR / CON / DEX / INT / WIS / CHA :: for each stat:
+
     - roll to determine the max base potential (top.3of5d6, then loop (1d6==6 ? +1 to max base + roll again else stop), max 25)
+
       - note the number of "special points", these are added to secondary abilities with partials
+
     - then roll 3d6 for current stat (swap potential and current if current > potential)
 
   secondary ability scores:
+
     - if any of the base scores are >18, set them to 18. Then after computing the score, add any "special points" to enhance it 
     size (human): 1d8 + (1/3 STR + 2/3 CON)/18*10 
     running speed (human): 1d8 + (1/3 STR + 2/3 DEX)/18*10
