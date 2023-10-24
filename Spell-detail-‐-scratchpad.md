@@ -36,6 +36,7 @@ Unskilled: 1d8 +(1d8==8 ? +1d6)
  - must roll at least 7 on the skill potential
 Novice - 1d10 +(1d6==6 ? +1d8)
 Basic - 1d15
+Proficient - 1d18
 Skilled - 1d20
 Expert - (top 2of3d10)
 Distinguished - 2+(top2.3d9)
