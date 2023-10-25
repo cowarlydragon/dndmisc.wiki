@@ -46,7 +46,7 @@ Grand Master - 10+(top 1of3d10)
 Epic - as GM +1d4 +(1d6==6 ? +1d4)x3
 Legendary - as GM +1d6 +(1d5==5 ? +1d6)x4
 Mythical - as GM +1d10 +(1d4==4 ? +1d8)x5
-Divine - as GM +1d20 +(1d3==3 ? +1d10)x6
+Gawdlike - as GM +1d20 +(1d3==3 ? +1d10)x6
 
 Skills in general:    
   General potential: core ability scores form the basis of the skill to 18 (like half str + half dex)
@@ -76,8 +76,32 @@ Combat?
 
 - trip, disarm
 
+Schools (AD&D):
 
+Matter: earth, nature, substance, and resistance to change
+ - earth attacks
+ - most nature magic
+ - growth of animals/plants
+ - conjuration
 
+Energy: fire, energy, lightning, flight, teleportation, 
+ - fire attacks
+ - fire ball
+
+Transmutation: water, time, alchemy, enhancement, healing
+
+Knowledge: air, flight, portals, gas attacks, divination/knowledge, enchantment/charm
+
+AD&D:
+Abjuration (vs Transmutation / Illusion) - Proection / Warding / Banishment
+Conjuration/Summon (vs Divination / Invocation) - bring objects or creatures from other locations
+Divination (vs Conjuration) - detection / gain knowledge
+Enchantment/Charm (vs Evocation / Necromancy) - bestow properties on objects or charm
+Illusion (vs Necro , Invoc, Abjur) - affect the mind or perception of things
+Evocation/Invocation (Enchant, conj) - channel magic energy to make effect
+Necromancy (Illusion, Enchant)
+Transmutation (Abjuration / Necro) - change properties of existing phenomena
+Elemental (Air, Earth, Fire, Water)
 
 
 
@@ -121,6 +145,39 @@ Snake Charm
 Speak with Animals
 
 Continual Light
+
+----
+Classes, Evolved Classes:
+
+Fighter
+- Knight
+- Duelist
+
+Archer
+
+
+Cleric
+
+
+Mage
+
+
+Rogue
+- Thief
+- Acrobat
+- Assassin
+
+Artificer
+- Blacksmith
+- Armorer
+- Potion alchemist
+- 
+
+
+
+
+
+
 
 
 
