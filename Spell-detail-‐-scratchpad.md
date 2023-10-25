@@ -174,7 +174,7 @@ Artificer
 - 
 
 
-
+BECMI: Ftr1-3 hits AC9 with a 10+ on 1d20 (55%
 
 
 
