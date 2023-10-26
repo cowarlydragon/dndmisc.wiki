@@ -1,7 +1,7 @@
 Ability Scores: 
   base:  STR / CON / DEX / INT / WIS / CHA :: for each stat:
 
-    - roll to determine the max base potential (top.3of5d6, then loop (1d6==6 ? +1 to max base + roll again else stop), max 25)
+    - roll to determine the max base potential (best.3of5d6, then loop (1d6==6 ? +1 to max base + roll again else stop), max 25)
 
       - note the number of "special points", these are added to secondary abilities with partials
 
@@ -10,24 +10,55 @@ Ability Scores:
   secondary ability scores:
 
     - if any of the base scores are >18, set them to 18. Then after computing the score, add any "special points" to enhance it 
-    size (human): 1d8 + (1/3 STR + 2/3 CON)/18*10 
-    running speed (human): 1d8 + (1/3 STR + 2/3 DEX)/18*10
-    reaction speed: 1d8 + (1/3 WIS + 2/3 DEX)/18*10
-    leadership: 1d8 + (1/3 WIS + 2/3 CHA)/18*10
-    grit/mental endurance: 1d8 + (2/3 WIS + 1/3 CON)/18*10
-    physical endurance: 1d8 + (CON)/18*10
+    size (human): 1d9 + (1/3 STR + 2/3 CON) / 2
+    running speed (human): 1d9 + (1/2 STR + 1/2 DEX) / 2
+    quickness: 1d9 + (1/3 WIS + 2/3 DEX) / 2
+    leadership: 1d9 + (1/3 WIS + 2/3 CHA) / 2
+    willpower: 1d9 + (2/3 WIS + 1/3 CON) / 2
+    stamina: 1d9 + 1/2 CON
+    health: 1d9 + 1/2 CON
+    starting hit points: 1d9 + 1/2 CON
+    reason: 1d9 + 1/2 INT
+    knowledge: 1d9 + 1/2 INT    
 
   save skills (generic, class may modify):
-    Fortitude: 2/3 P.E. + 1/3 CON + 3d6
-    Will: 2/3 M.E. + 1/3 WIS + 3d6
-    Reflex: 1/3 react + 1/3 DEX + 1/3 WIS + 3d6
+    Fortitude: 2/3 P.E. + 1/3 CON + 5d6
+    Will: 2/3 M.E. + 1/3 WIS + 5d6
+    Reflex: 1/3 react + 1/3 DEX + 1/3 WIS + 5d6
 
 Grades of Skill:
-  - for each skill, roll 3d6 for natural affinity to the skill
+  - for each skill, roll 5d6 for natural affinity to the skill (skills can top out at up to 48)
   - note that a high natural affinity for a skill can overcome low ability scores. 
   - the skill + the core ability contribution represents the maximum potential "level" of the skill
   - character classes can enhance the natural affinity roll if it is low, classes help with the floor
   - derivative/activated/evolutionary skills may roll differently that 3d6, such as 6+2d6, to indicate skill similarities
+
+Starting skill rank of a class skill at "class level 1"  :
+- for each 15 ranks of potential, the PC starts at 1 bonus skill rank
+- rank gains for each class level up:
+  >36 rank potentials: +1d6 ranks
+  >24 rank potentials: +1d4 ranks
+  >12 rank potentials: +1d2 ranks
+  else +(1d2-1) ranks/level
+
+skill rank 0: unskilled
+rank 1-6: basic
+rank 7-12: proficient
+rank 13-18: skilled
+rank 19-24: expert
+rank 25-30: distinguished
+rank 31-36: elite
+rank 37-42: master
+rank 42-48: grandmaster
+rank 49-60: epic
+rank 51-72: legendary
+rank 73-84: mythical
+rank 85+: gawdlike
+
+Not all skills scale to those levels, some are more rudimentary and pass/fail. 
+Some of skills are capped, but then form the basis of qualifiers for other more in-depth skills
+
+
 
 Check roll (aka 1d20 in d20): 
 Unskilled: 1d8 +(1d8==8 ? +1d6)
@@ -52,6 +83,31 @@ Skills in general:
   General potential: core ability scores form the basis of the skill to 18 (like half str + half dex)
   Specific potential: roll 3d6 (if school/class related then roll may be better like 6+2d6)
   Total potential is the sum of general and specific potential, plus INT and WIS modifiers, if <0, skill cannot be learned
+
+Fighter skills:
+- melee attack accuracy
+- melee attack speed
+- melee damage
+- thrown attack accuracy
+- thrown attack speed
+- thrown damage
+- bow accuracy
+- bow reload speed
+- bow range increase
+- slice damage reduction
+- pierce damage reduction
+- blunt damage reduction
+- armor tactics
+- shield tactics
+- weapon specialization/mastery
+- block opponent (prevent tactical movement of opponent)
+- disarm
+- dodging
+- deflect
+- parrying
+- unbalance
+- wrestling
+- chained attack
 
 -------------------- 
 Combat? 
