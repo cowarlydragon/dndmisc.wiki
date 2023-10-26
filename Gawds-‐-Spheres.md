@@ -1,28 +1,28 @@
 The Positive Spheres are slightly different from the BECMI Spheres:
 
-Matter : Matter is essentially the same, it provides substance and permanence
+Matter : Matter is essentially the same, it provides substance and permanence (dynast)
 
-Energy: Energy is essentially the same, it provides power, energy, and disruption
+Energy: Energy is essentially the same, it provides power, energy, and disruption (paragon)
 
-Change: replaces/includes Time, it provides the framework of transmutation, reaction, flow, evolution, and time
+Change: replaces/includes Time, it provides the framework of transmutation, reaction, flow, evolution, and time (epic hero)
 
-Design: replaces Thought, it concerns itself with form, art, ideas, sophistication, and the metaphysical
+Design: replaces Thought, it concerns itself with form, art, ideas, sophistication, and the metaphysical (polymath)
 
 Matter and Change are strongly opposed to each other, it is the "blood feud" of the positive spheres
 Energy and Design are weakly opposed to each other, a lesser political conflict of the positive spheres.
 
 Entropy has been expanded to four opposing negative spheres:
 
-Negative Sphere of Destruction: negates matter
+Negative Sphere of Destruction: negates matter (ravaging/conquest - destroy people and empires using armies or disasters)
   Primary hierarch: Thanatos
 
-Negative Sphere of Dissipation (negates energy): decreases energy to silence, darkness, and nothingness
+Negative Sphere of Dissipation (negates energy): decreases energy to silence, darkness, and nothingness (archvillain/defiler/betrayer - disrupt and organization or ideal from within)
   Primary hierarch: Nyx
 
-Negative Sphere of Corruption (negates change): twists transmutations to malevolent, undesired, and twisted outcomes
+Negative Sphere of Corruption (negates change): twists transmutations to malevolent, undesired, and twisted outcomes (establish an evil dungeon, evil nation, or evil religion that sows chaos and misery over a long time and disrupts civilization)
   Primary hierarch: Asmodeus
 
-Negative Sphere of Decay (negates design): rots and returns forms and designs to their base components, essentially pure Entropy
+Negative Sphere of Decay (negates design): rots and returns forms and designs to their base components, essentially pure Entropy (exterminator - completely destroy an idea, species, civilization, or item)
   Primary hierarch: Hel
 
 The Sphere of Destruction, led by Thanatos, seeks to destroy the fabric of the universe and bring about its end. Most important to it is matter, the substance of everything. It seeks to disintegrate, tear apart, destroy, and consume it. Vaults of Pandius would call this the sphere of Ravening or Void. It is associated with demons. 
