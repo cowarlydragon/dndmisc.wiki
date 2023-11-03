@@ -233,7 +233,47 @@ Artificer
 BECMI: Ftr1-3 hits AC9 with a 10+ on 1d20 (55%
 
 
+BECMI ftr titles:
 
+Veteran: has survived combat
+Warrior: kinda basic
+Swordmaster: uh, ok, so what if you're not a sword? Implied weapon mastery abilities
+Hero: generic, but maybe implies low-superhuman abilities?
+Swashbuckler: more of a pirate thing, and a rogue/fighter hybrid
+Myrmidon: dictionary: amoral subordinate willing to do the dirty work. ancient tribe in greece. retainers of Achilles
+Champion 
+Superhero: explicitly implies medium-superhuman abilities/durability
+Lord
 
+BECMI mage titles:
 
+Medium: one who channels spirits in real life, contact the dead, gain information, channel energy
+Seer: supernatural insight
+Conjurer: make something from nothing
+Magician: duh
+Enchanter: one who psychologically manipulates
+Warlock: aka witch (curses, polymorph
+Sorcerer: one who uses "sorcery"
+Necromancer: death mage
+Wizard: general title
+
+Conjuration: producing something that wasn't there before / out of thin air
+- Summoner: summon monsters
+Divination: supernatural knowledge / knowing / revealing / intuiting
+Enchantment: manipulate mental states
+Abjuration: barriers and shields and protection
+Illusion: ...illusions
+Necromancy: death spells
+Evocation: manipulation of energy and elements
+Transmutation: polymorphing, changing matter to other matter, changing forms to other forms
+Chronomancy: Time magic
+Dimensional/Planar/Gate magic
+Life: healing magic
+"Pattern"
+"Trump"
+
+Elements: Earth, Fire, Water, Air
+
+Spheres: Matter, Energy, Change, Form/Ideal
+         Void, Dissipation, Chaos, Corruption
 
