@@ -29,3 +29,4 @@ possibilities:
 - defense-only stance: no attack (except possible triggered counterattacks), but help mitigate disadvantage
 - squad skills: armor walls, combined attacks with 2 or more fighters side by side
 - endurance tracking: battle is exhausting, various attacks use stamina.
+- weapon speed vs weapon reach
