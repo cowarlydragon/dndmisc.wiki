@@ -25,3 +25,6 @@ possibilities:
 - throws / trips
 - anticipate/analyze/predict: get to know an opponents attacks so they can defend and attack them better
 - special attacks randomly trigger 
+- delay, slow, and trip attacks bypass armor, and in fact armor makes them more effective
+- defense-only stance: no attack (except possible triggered counterattacks), but help mitigate disadvantage
+- squad skills: armor walls, combined attacks with 2 or more fighters side by side
